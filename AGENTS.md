@@ -16,7 +16,7 @@ via MX records.
 ## Workflow
 
 ```bash
-cd /storage/emulated/0/AI-Projects/html-test/email-check-api
+# from the repo root
 python -m pytest
 git add . && git commit -m "msg" && git push
 ```
